@@ -1,0 +1,15 @@
+{
+  "name": "dcbot",
+  "version": "1.0.0",
+  "description": "Personal Discord server structure reset bot with strict owner and guild guardrails",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10"
+  }
+}
